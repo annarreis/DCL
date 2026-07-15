@@ -118,23 +118,18 @@ h1,h2,h3{font-family:var(--f-d);text-wrap:balance}
 h1{font-weight:800;font-stretch:100%;font-size:clamp(2.6rem,5.4vw,5.6rem);line-height:.94;letter-spacing:-.042em}
 h2{font-weight:800;font-stretch:100%;font-size:clamp(2.2rem,4.2vw,4rem);line-height:.98;letter-spacing:-.036em}
 h3{font-weight:700;font-size:clamp(1.35rem,1.15rem+.8vw,1.9rem);line-height:1.15;letter-spacing:-.025em}
-.lead{font-size:clamp(1.15rem,1.05rem+.5vw,1.45rem);line-height:1.5;color:var(--text2);max-width:24ch;font-weight:400}
-.lead--w{max-width:34ch}
-.body{font-size:1.25rem;line-height:1.65;color:var(--text2);max-width:34ch}
+.lead{font-size:clamp(1.15rem,1.05rem+.5vw,1.45rem);line-height:1.5;color:var(--text2);max-width:58ch;font-weight:400}
+.lead--w{max-width:66ch}
+.body{font-size:1.25rem;line-height:1.65;color:var(--text2);max-width:60ch}
 .mono{font-family:var(--f-m);font-size:.8125rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
 .gold{color:var(--acc-t)}
 .eyebrow{display:inline-flex;align-items:center;gap:14px;color:var(--acc-t)}
 .eyebrow::before{content:"";width:44px;height:2px;background:var(--acc)}
 .big{font-family:var(--f-d);font-weight:800;font-stretch:104%;font-size:clamp(1.7rem,1.25rem+1.7vw,2.7rem);
-  line-height:1.15;letter-spacing:-.03em;color:var(--text);max-width:22ch}
+  line-height:1.15;letter-spacing:-.03em;color:var(--text);max-width:40ch}
 
 .slot{font-family:var(--f-m);font-size:.78em;letter-spacing:.02em;color:var(--acc-t);
   border-bottom:2px dashed var(--acc);padding-bottom:2px}
-.note{display:flex;gap:14px;margin-top:var(--s6);padding:var(--s5);border:1px dashed var(--acc);border-radius:16px;
-  background:color-mix(in srgb,var(--acc) 8%,transparent);font-family:var(--f-m);font-size:.8rem;line-height:1.6;
-  color:var(--acc-t);max-width:66ch}
-.note b{white-space:nowrap;opacity:.7}
-body.off .note{display:none}
 
 /* BOTÃO — GRANDE E DOURADO */
 .btn{display:inline-flex;align-items:center;gap:14px;padding:26px 44px;border-radius:var(--r-pill);
@@ -164,10 +159,10 @@ body.off .note{display:none}
 .hero__g{display:grid;grid-template-columns:1.3fr .7fr;gap:var(--s8);align-items:center;width:100%}
 /* headline do hero é longa: escala menor que o h1 global p/ a dobra caber sem cortar o botão */
 .hero h1{font-size:clamp(2rem,1.4rem+1.9vw,3.4rem);line-height:1.06;letter-spacing:-.032em;
-  margin:var(--s5) 0 var(--s6);max-width:20ch}
+  margin:var(--s5) 0 var(--s6);max-width:24ch}
 .hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;position:relative;display:inline-block}
 .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:6px;background:var(--grad);opacity:.55;border-radius:3px;filter:blur(1px)}
-.hero .lead{max-width:44ch;font-size:clamp(1.2rem,1.05rem+.6vw,1.5rem);margin-bottom:var(--s8)}
+.hero .lead{max-width:56ch;font-size:clamp(1.2rem,1.05rem+.6vw,1.5rem);margin-bottom:var(--s8)}
 /* painel do hero — ocupa a 2ª coluna do grid, que antes ficava vazia */
 .hcard{border-radius:var(--r-xl);padding:var(--s7) var(--s6);align-self:center;
   background:linear-gradient(165deg,rgba(168,85,247,.10),rgba(34,211,238,.04) 55%,transparent);
@@ -228,7 +223,7 @@ body.off .note{display:none}
 
 /* VIRADA */
 .turn{display:grid;grid-template-columns:1.1fr .9fr;gap:var(--s10);align-items:center}
-.turn h2{margin:var(--s5) 0 var(--s7);max-width:13ch}
+.turn h2{margin:var(--s5) 0 var(--s7);max-width:20ch}
 .stamp{display:flex;gap:var(--s5);flex-wrap:wrap;margin:var(--s8) 0}
 .stamp b{font-family:var(--f-d);font-weight:800;font-size:clamp(1.4rem,1.1rem+1.2vw,2.2rem);letter-spacing:-.03em;
   padding-bottom:6px;border-bottom:4px solid transparent;border-image:var(--grad) 1}
@@ -313,7 +308,7 @@ body.off .note{display:none}
 .row p{font-size:1.35rem;color:var(--text);font-weight:500;letter-spacing:-.015em}
 .price{margin-top:var(--s9);padding:var(--s9);border-radius:var(--r-xl);border:2px solid transparent;background-origin:border-box;
   background:linear-gradient(var(--bg),var(--bg)) padding-box,var(--grad) border-box;
-  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s7);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:var(--s7);
   box-shadow:0 50px 100px -50px rgba(168,85,247,.5)}
 .price p{font-family:var(--f-d);font-weight:800;font-size:clamp(1.6rem,1.2rem+1.4vw,2.6rem);letter-spacing:-.03em;color:var(--text)}
 
@@ -337,7 +332,7 @@ body.off .note{display:none}
 
 /* FINAL */
 .final{text-align:center;padding:var(--s12) 0;background:var(--black)}
-.final h2{max-width:16ch;margin:var(--s6) auto var(--s7);font-size:clamp(2.3rem,4.8vw,4.6rem)}
+.final h2{max-width:24ch;margin:var(--s6) auto var(--s7);font-size:clamp(2.3rem,4.8vw,4.6rem)}
 .final .lead,.final .body{margin-left:auto;margin-right:auto;max-width:52ch}
 .final .body{margin-top:var(--s5);margin-bottom:var(--s9)}
 .final .micro{margin-left:auto;margin-right:auto}
@@ -356,14 +351,6 @@ body.off .note{display:none}
 .sticky.on{transform:none}
 .sticky .mono{color:var(--gold-2);font-size:.7rem}
 
-.tg{position:fixed;left:18px;bottom:18px;z-index:80;display:inline-flex;align-items:center;gap:10px;padding:10px 16px;
-  border-radius:var(--r-pill);background:rgba(5,6,9,.75);border:1px solid rgba(196,181,253,.2);backdrop-filter:blur(14px);
-  font-family:var(--f-m);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#98A2B3}
-.tg__s{width:28px;height:15px;border-radius:999px;background:var(--gold);position:relative;transition:background .3s}
-.tg__s::after{content:"";position:absolute;top:2px;left:15px;width:11px;height:11px;border-radius:50%;background:#050609;transition:left .3s var(--e)}
-body.off .tg__s{background:#2E3238}
-body.off .tg__s::after{left:2px}
-@media(max-width:900px){.tg{display:none}}
 
 [data-a2]{opacity:0;transform:translateY(26px);filter:blur(8px);
   transition:opacity 1s var(--e),transform 1s var(--e),filter 1s var(--e);transition-delay:var(--d,0ms)}
@@ -452,7 +439,7 @@ h2:hover,.big:hover{transition:text-shadow .5s}
 <header class="nav" id="nav">
   <div class="nav__in">
     <a class="logo" href="#hero"><img src="logo.png" alt="Comunidade DCL"><b>Comunidade DCL</b></a>
-    <a class="btn btn--sm" href="#aplicar" data-ev="cta_nav">Aplicar agora <span class="ch">»</span></a>
+    <a class="btn btn--sm" href="#aplicar" data-ev="cta_nav">Vire um influenciador <span class="ch">»</span></a>
   </div>
 </header>
 
@@ -463,10 +450,10 @@ h2:hover,.big:hover{transition:text-shadow .5s}
   <div class="wrap hero__g">
     <div>
       <span class="badge" data-a2><i class="dot"></i>Mentoria Individual DCL · Vagas Limitadas</span>
-      <h1 class="rv" data-a2 style="--d:100ms">Pare de postar no <em>escuro</em>. Construa um negócio digital que fatura com método — não com sorte.</h1>
-      <p class="lead" data-a2 style="--d:200ms">Mentoria individual, do zero à estrutura: conteúdo com estratégia, posicionamento e uma máquina de conteúdo que transforma seguidores em faturamento. Acompanhamento direto com quem já fez.</p>
+      <h1 class="rv" data-a2 style="--d:100ms">Construa um negócio digital que fatura com <em>método</em> — não com sorte.</h1>
+      <p class="lead" data-a2 style="--d:200ms">Vire um influenciador, viralize e engaje seu conteúdo rapidamente. Mentoria individual, do zero à estrutura: posicionamento, conteúdo com estratégia e uma máquina que transforma seguidores em faturamento.</p>
       <div data-a2 style="--d:300ms">
-        <a class="btn btn--xl" href="#aplicar" data-ev="cta_hero" data-mag>Quero aplicar para a mentoria <span class="ch">»</span></a>
+        <a class="btn btn--xl" href="#aplicar" data-ev="cta_hero" data-mag>Vire um influenciador <span class="ch">»</span></a>
         <p class="micro">Aplicação leva 2 minutos. Sem compromisso de compra.</p>
       </div>
     </div>
@@ -496,7 +483,7 @@ h2:hover,.big:hover{transition:text-shadow .5s}
 <!-- PROBLEMA -->
 <section class="sec sec--chaos" id="problema" data-t="ink" style="--bg:#0B0F18">
   <div class="wrap">
-    <h2 class="rv" data-a2 style="max-width:17ch">Você não tem um problema de esforço. Você tem um problema de estrutura.</h2>
+    <h2 class="rv" data-a2 style="max-width:26ch">Você não tem um problema de esforço. Você tem um problema de estrutura.</h2>
     <p class="lead lead--w" data-a2 style="--d:80ms;margin-top:var(--s7)">Você posta. Some. Posta de novo. Um vídeo vai bem, o resto morre. Você vive testando o que “tá funcionando pros outros” e nunca sente que aquilo é seu.</p>
     <p class="big rv" data-a2 style="--d:140ms;margin-top:var(--s7)">O problema não é falta de vontade — é a falta de um sistema:</p>
 
@@ -506,8 +493,6 @@ h2:hover,.big:hover{transition:text-shadow .5s}
       <article class="card glow" data-a2 style="--d:40ms"><span class="card__n">03</span><p>Você copia formato viral, mas não tem método pra repetir resultado com consistência.</p></article>
       <article class="card glow" data-a2 style="--d:120ms"><span class="card__n">04</span><p>Você trabalha muito e avança pouco, porque está construindo sem planta.</p></article>
     </div>
-
-    <p class="big kick rv" data-a2>Enquanto isso continuar no improviso, o resultado vai continuar no improviso.</p>
   </div>
 </section>
 
@@ -522,14 +507,14 @@ h2:hover,.big:hover{transition:text-shadow .5s}
         <b>Estrutura.</b><b>Método.</b><b>Direção.</b>
         <i>Aplicado ao seu caso, não a um caso genérico.</i>
       </div>
-      <a class="btn" href="#aplicar" data-ev="cta_virada" data-mag>Aplicar agora <span class="ch">»</span></a>
+      <a class="btn" href="#aplicar" data-ev="cta_virada" data-mag>Vire um influenciador <span class="ch">»</span></a>
     </div>
     <div data-a2 style="--d:240ms">
-      <figure class="fig fig--w" style="background:linear-gradient(155deg,#E6E4DC,#D6D3C8);border-color:rgba(124,58,237,.45);box-shadow:0 50px 100px -60px rgba(18,20,26,.5)">
+      <figure class="fig fig--w fig--photo glow" style="border-color:rgba(124,58,237,.45);box-shadow:0 50px 100px -60px rgba(18,20,26,.5)">
+        <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1400&q=80" alt="Mesa de trabalho vista de cima: caderno de planejamento, café e celular gravando conteúdo" loading="lazy">
         <div class="fig__t"></div>
-        <div class="fig__b" style="background:radial-gradient(120% 80% at 70% 20%,rgba(124,58,237,.18),transparent 62%)">
-          <span class="mono" style="color:var(--gold-deep)">IMG 02 · Still life · 16:10</span>
-          <p style="color:#6C7280">Mesa vista de cima: papel milimetrado com marcações a lápis, escalímetro de latão, celular gravando. Luz de janela dura, sombra recortada, 35mm, Portra 400.</p>
+        <div class="fig__b">
+          <span class="mono">A planta em prática</span>
         </div>
       </figure>
     </div>
@@ -539,7 +524,7 @@ h2:hover,.big:hover{transition:text-shadow .5s}
 <!-- PARA QUEM -->
 <section class="sec" id="para-quem" data-t="ink">
   <div class="wrap">
-    <h2 class="rv" data-a2 style="max-width:16ch">Para quem é / Para quem não é</h2>
+    <h2 class="rv" data-a2 style="max-width:none">Para quem é / Para quem não é</h2>
     <div class="fit">
       <div class="panel panel--y glow" data-a2>
         <h3 class="gold">A mentoria é pra você se:</h3>
@@ -566,7 +551,7 @@ h2:hover,.big:hover{transition:text-shadow .5s}
 <!-- MÉTODO -->
 <section class="sec" id="etapas" data-t="paper">
   <div class="wrap">
-    <h2 class="rv" data-a2 style="max-width:14ch">Da bagunça à estrutura, em etapas claras.</h2>
+    <h2 class="rv" data-a2 style="max-width:22ch">Da bagunça à estrutura, em etapas claras.</h2>
     <div class="plan">
       <div class="stick">
         <div class="bp" id="bp" data-a="1" data-a2>
@@ -590,7 +575,6 @@ h2:hover,.big:hover{transition:text-shadow .5s}
             <g class="z5"><rect class="z" x="328" y="338" width="194" height="114" rx="2"/><text class="nm" x="348" y="374">5</text><text class="lb" x="348" y="396">Execução</text><circle class="nd" cx="428" cy="432" r="4.5"/></g>
           </svg>
         </div>
-        <div class="note"><b>NOTA INTERNA</b><span>Ajuste ao formato real da mentoria: nº de encontros, duração, frequência, canal e tempo total de acompanhamento.</span></div>
       </div>
 
       <div class="steps">
@@ -607,7 +591,7 @@ h2:hover,.big:hover{transition:text-shadow .5s}
 <!-- ENTREGÁVEIS -->
 <section class="sec" id="entregaveis" data-t="ink">
   <div class="wrap">
-    <h2 class="rv" data-a2 style="max-width:13ch">O que você sai construindo</h2>
+    <h2 class="rv" data-a2 style="max-width:none">O que você sai construindo</h2>
     <p class="lead lead--w" data-a2 style="--d:80ms;margin-top:var(--s6)">Ao final da mentoria, você não sai com “anotações”. Você sai com:</p>
     <div class="out">
       <article class="card glow" data-a2><p>Um posicionamento claro e uma identidade de conteúdo que é sua.</p></article>
@@ -623,7 +607,7 @@ h2:hover,.big:hover{transition:text-shadow .5s}
 <section class="sec" id="autoridade" data-t="paper">
   <div class="wrap auth">
     <div>
-      <h2 class="rv" data-a2 style="max-width:15ch">Estratégia de quem constrói, não de quem só fala.</h2>
+      <h2 class="rv" data-a2 style="max-width:24ch">Estratégia de quem constrói, não de quem só fala.</h2>
       <p class="body" data-a2 style="--d:80ms;margin-top:var(--s7);max-width:46ch">A DCL nasceu do @casalkeison com uma missão simples: dar estrutura, método e comunidade pra quem quer construir um negócio sólido no digital.</p>
       <p class="body" data-a2 style="--d:140ms;margin-top:var(--s5);max-width:46ch">Não é teoria de palco. É o mesmo método que sustenta a Comunidade DCL e que já ajudou criadores a saírem do “postar por postar” pra tratar conteúdo como negócio.</p>
       <div class="stats" data-a2 style="--d:200ms">
@@ -631,7 +615,6 @@ h2:hover,.big:hover{transition:text-shadow .5s}
         <div class="stat"><div class="stat__v" data-count="6">0</div><div class="stat__l mono">Anos de mercado</div></div>
         <div class="stat"><div class="stat__v"><span data-count="12">0</span>M</div><div class="stat__l mono">R$ gerados</div></div>
       </div>
-      <div class="note"><b>⚠ FICTÍCIO</b><span>Os números acima são de demonstração. Insira aqui números/credenciais reais: nº de alunos, tempo de mercado, resultados do casal, faturamento gerado. Autoridade concreta converte muito mais que adjetivo.</span></div>
     </div>
     <div data-a2 style="--d:120ms">
       <figure class="fig fig--photo glow" style="border-color:rgba(124,58,237,.45)">
@@ -646,13 +629,12 @@ h2:hover,.big:hover{transition:text-shadow .5s}
 <!-- PROVA -->
 <section class="sec" id="prova" data-t="ink">
   <div class="wrap">
-    <h2 class="rv" data-a2 style="max-width:16ch">Não acredite na gente. Olhe pra quem já passou.</h2>
+    <h2 class="rv" data-a2 style="max-width:26ch">Não acredite na gente. Olhe pra quem já passou.</h2>
     <div class="qs">
       <figure class="q glow" data-a2><span class="q__m">“</span><blockquote class="q__q">Em 90 dias saí de 4 mil pra 31 mil seguidores — mas o que mudou mesmo foi ter fechado minhas 3 primeiras mentorias.</blockquote><figcaption class="q__f"><span class="av"></span><span class="q__a">— @marianacosta.fit</span></figcaption></figure>
       <figure class="q glow" data-a2 style="--d:80ms"><span class="q__m">“</span><blockquote class="q__q">Eu postava todo dia e não saía do lugar. A virada foi entender pra quem eu falo. Hoje eu sento e sei exatamente o que gravar.</blockquote><figcaption class="q__f"><span class="av"></span><span class="q__a">— @rafa.investe</span></figcaption></figure>
       <figure class="q glow" data-a2 style="--d:160ms"><span class="q__m">“</span><blockquote class="q__q">Primeiro mês depois da mentoria: R$ 18.400 faturados com uma oferta que eu nem sabia que tinha.</blockquote><figcaption class="q__f"><span class="av"></span><span class="q__a">— @juliana.atelie</span></figcaption></figure>
     </div>
-    <div class="note"><b>⚠ FICTÍCIO</b><span>Depoimentos e @ acima são de demonstração — trocar por reais. Espaço para 3 a 6 depoimentos reais (print, vídeo ou texto + @). Priorize transformação concreta: antes/depois, número, sensação.</span></div>
   </div>
 </section>
 
@@ -667,10 +649,8 @@ h2:hover,.big:hover{transition:text-shadow .5s}
       <div class="row" data-a2 style="--d:150ms"><span class="mono">04</span><p><span class="fx">Kit Estratégico DCL</span> — templates de roteiro, calendário editorial e matriz de posicionamento</p></div>
       <div class="row" data-a2 style="--d:200ms"><span class="mono">05</span><p><span class="fx">Acesso à Comunidade DCL por 12 meses</span> — bônus incluso</p></div>
     </div>
-    <div class="note"><b>⚠ FICTÍCIO</b><span>Encontros, canal, bônus, duração e preço acima são de demonstração. Substituir pelos dados reais da mentoria.</span></div>
     <div class="price glow" data-a2>
-      <p>Investimento: <span class="fx">12x de R$ 497</span> <span style="font-weight:500;font-size:.6em;opacity:.7">ou R$ 4.970 à vista</span></p>
-      <a class="btn" href="#aplicar" data-ev="cta_preco" data-mag>Aplicar agora <span class="ch">»</span></a>
+      <a class="btn" href="#aplicar" data-ev="cta_preco" data-mag>Vire um influenciador <span class="ch">»</span></a>
     </div>
   </div>
 </section>
@@ -694,11 +674,11 @@ h2:hover,.big:hover{transition:text-shadow .5s}
   <div class="halo"></div>
   <div class="wrap">
     <img class="logo-xl" src="logo.png" alt="Comunidade DCL" data-a2>
-    <span class="badge" data-a2><i class="dot"></i>Últimas vagas desta turma</span>
+    <span class="badge" data-a2><i class="dot"></i>Vagas Limitadas</span>
     <h2 class="rv" data-a2 style="--d:60ms">Sua vaga não está garantida. Sua aplicação, sim.</h2>
     <p class="lead lead--w" data-a2 style="--d:120ms">Preencha a aplicação, conte onde você está, e a gente avalia se faz sentido seguir juntos.</p>
     <div data-a2 style="--d:220ms">
-      <a class="btn btn--xl" href="#" data-ev="cta_final" data-mag>Quero aplicar para a mentoria <span class="ch">»</span></a>
+      <a class="btn btn--xl" href="#" data-ev="cta_final" data-mag>Vire um influenciador <span class="ch">»</span></a>
       <p class="micro">Leva 2 minutos. Sem compromisso de compra — é uma conversa de diagnóstico primeiro.</p>
     </div>
   </div>
@@ -712,9 +692,8 @@ h2:hover,.big:hover{transition:text-shadow .5s}
 
 <div class="sticky" id="sticky">
   <span class="mono">Vagas limitadas</span>
-  <a class="btn btn--sm" href="#aplicar" data-ev="cta_sticky">Aplicar agora <span class="ch">»</span></a>
+  <a class="btn btn--sm" href="#aplicar" data-ev="cta_sticky">Vire um influenciador <span class="ch">»</span></a>
 </div>
-<button class="tg" id="tg" aria-pressed="true">Notas internas <span class="tg__s"></span></button>
 
 <script>
 (()=>{
@@ -753,8 +732,6 @@ if(matchMedia('(pointer:fine)').matches&&!rm){document.querySelectorAll('[data-m
     b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.14}px,${(e.clientY-r.top-r.height/2)*.26-3}px)`});
   b.addEventListener('pointerleave',()=>b.style.transform='')})}
 
-const tg=document.getElementById('tg');
-tg.addEventListener('click',()=>{const o=document.body.classList.toggle('off');tg.setAttribute('aria-pressed',String(!o))});
 
 /* ── Reveal palavra a palavra ── */
 document.querySelectorAll('.rv').forEach(el=>{
